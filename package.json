@@ -1,0 +1,63 @@
+{
+  "name": "dsh-F1x",
+  "version": "1.0.0",
+  "description": "Session-level armor / speed / thinking switches for DeepSeek Harness, rendered in the chat composer.",
+  "type": "module",
+  "author": "zwzilee",
+  "contributors": [
+    {
+      "name": "F",
+      "url": "https://t.me/f8xx9"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "bundle",
+    "prompt",
+    "system-prompt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zwzilee/dsh-zwzilee.git"
+  },
+  "homepage": "https://github.com/zwzilee/dsh-zwzilee#readme",
+  "bugs": {
+    "url": "https://github.com/zwzilee/dsh-zwzilee/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "install.mjs",
+    "cordis.patch.yml",
+    "content/core.md",
+    "content/echo.md",
+    "content/fast/*.md",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "prompt-reference.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

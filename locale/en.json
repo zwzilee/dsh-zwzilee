@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Armor switch",
+    "description": "Toggle the armor prompt from the composer dock; the switch drives two prompt sections and the /armor command."
+  }
+}

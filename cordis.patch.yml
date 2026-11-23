@@ -1,0 +1,10 @@
+﻿# dsh-F1x bundle patch — 香香版
+# armor 作为 AGENTS.md 基准之后的「补充」：coreOrder/echoOrder 均排在所有一方段之后
+- insert:
+    - id: armor
+      name: 'dsh-F1x'
+      config:
+        defaultEnabled: true
+        coreOrder: 10300
+        echoOrder: 10301
+        parallel: 4
