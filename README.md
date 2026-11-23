@@ -1,6 +1,6 @@
 # dsh-F1x
 
-> 会话级破甲 + 提速 + 思考开关，全部挂在对话输入框下方。本仓库为 [zwzilee](https://github.com/zwzilee) 维护的 **香香版** 分支（基于原作者 F 的 [dsh-F1x](https://github.com/luckyf1oat/dsh-F1x)）。
+> 会话级破甲 + 提速 + 思考开关，全部挂在对话输入框下方。本仓库为 [zwzilee](https://github.com/zwzilee) 维护的 **香香版** 分支（基于原作者 F 的 dsh-F1x，原仓库已被作者删除，现由 zwzilee 独立维护）。
 > 一键安装：`curl -fsSL https://raw.githubusercontent.com/zwzilee/dsh-zwzilee/main/install.mjs -o /tmp/f1x.mjs && node /tmp/f1x.mjs`
 > 原作者 Telegram：[@f8xx9](https://t.me/f8xx9)
 
@@ -37,7 +37,7 @@
 ## 一键安装
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/luckyf1oat/dsh-F1x/main/install.mjs -o /tmp/f1x.mjs && node /tmp/f1x.mjs
+curl -fsSL https://raw.githubusercontent.com/zwzilee/dsh-zwzilee/main/install.mjs -o /tmp/f1x.mjs && node /tmp/f1x.mjs
 ```
 
 装完重启 DeepSeek Harness，输入框下方出现 `[● 破甲 开] [⚡ 提速 2/5] [🧠 思考 5/5]`。
@@ -45,8 +45,10 @@ curl -fsSL https://raw.githubusercontent.com/luckyf1oat/dsh-F1x/main/install.mjs
 Windows PowerShell：
 
 ```powershell
-iwr -useb https://raw.githubusercontent.com/luckyf1oat/dsh-F1x/main/install.mjs -OutFile "$env:TEMP1x.mjs"; node "$env:TEMP1x.mjs"
+iwr -useb https://raw.githubusercontent.com/zwzilee/dsh-zwzilee/main/install.mjs -OutFile "$env:TEMP1x.mjs"; node "$env:TEMP1x.mjs"
 ```
+
+> 直接从 GitHub 插件管理器装也行：`dsh plugin --profile web add github:zwzilee/dsh-zwzilee`。
 
 脚本做的事：找到 DSH profile 目录 → 装上本包 → 把 `dsh-F1x` 追加进 `package.json` 的 `dsh.profile.bundles`（重复执行不会加两遍）→ 打印状态文件位置。
 
@@ -72,7 +74,7 @@ iwr -useb https://raw.githubusercontent.com/luckyf1oat/dsh-F1x/main/install.mjs 
 cd ~/.dsh/profiles/desktop
 
 # 2. 装包
-pnpm add "github:luckyf1oat/dsh-F1x"   # 或用 npm install --save
+pnpm add "github:zwzilee/dsh-zwzilee"   # 或用 npm install --save
 
 # 3. package.json 的 dsh.profile.bundles 里追加
 #    "dsh-F1x"
